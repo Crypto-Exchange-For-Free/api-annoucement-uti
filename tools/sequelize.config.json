@@ -1,0 +1,9 @@
+{
+  "timestamp": true,
+  "underscored": true,
+  "caseModel": "p",
+  "caseProp": "c",
+  "dialect": "mysql",
+  "lang": "ts",
+  "caseFile": "k"
+}
